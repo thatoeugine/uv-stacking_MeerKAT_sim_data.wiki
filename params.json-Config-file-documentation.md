@@ -1,4 +1,4 @@
-```json
+```
 {"Simulator_params":{
 "working_directory": "/scratch/users/thatomanamela/Results/testing/",
 "trecs_params_file": "stackingdepth2.ini",  # .ini being used 
