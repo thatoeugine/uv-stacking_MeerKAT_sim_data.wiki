@@ -1,12 +1,31 @@
-```
-{"Simulator_params":{ # Simulation parameters
-"working_directory": "/scratch/users/thatomanamela/Results/testing/", # path where results will be stored
-"trecs_params_file": "stackingdepth2.ini",  # .ini being used
-"msfile_name": "MeerKAT_3GHz_TRECS_srcs_RA0deg_Dec-30deg.MS", # simulated measurement set name
-"ra_deg0": 0,  # phase centre Right Ascension of the observation
-"dec_deg0": -30, #phase centre Declination of the observation
-"obs_length_hr": 1, # observation length in hours
-"nchan": 16,  #  Number of channels
+### Full documentation of the params.json configuration file 
+
+#### Simulator_params: ***Simulation parameters***
+working_directory:    Path where results will be saved 
+                      format: str
+                      e.g: "/scratch/users/thatomanamela/Results/testing/"
+
+trecs_params_file:  simuCLASS congfig file being used
+                    format: str
+                    e.g: "stackingdepth2.ini"
+
+msfile_name:       Simulated measurement set name
+                   format: str
+                   e.g: "MeerKAT_3GHz_TRECS_srcs_RA0deg_Dec-30deg.MS"
+
+ra_deg0:         Right Ascension at the phase centre of the observation in units of degrees
+                 format: float   
+                 e.g: 0
+ 
+"dec_deg0":      Declination at the phase centre of the observation in units of degrees
+                 format: float 
+                 e.g: 30
+
+obs_length_hr:   Observation length in hours
+                 format: int
+                 e.g: 1
+
+nchan: 16,  #  Number of channels
 "dtime_s": 8,  # intergration time in secounds
 "freq0_MHz": "3000MHz", # observational frequency 
 "dfreq_MHz": "0.209MHz", # integration frequency
@@ -39,4 +58,3 @@
 "weighting": "briggs", # CLEAN weighting
 "robust": -0.5 # weighting robust parameters
 }}  
-```
